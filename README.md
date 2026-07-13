@@ -35,7 +35,7 @@ DevOps, Cloud, or Platform Engineering roles where I can own infrastructure end-
 
 ## 👋 About Me
 
-I'm a **DevOps Engineer** who builds scalable, secure, automated cloud systems — and the **Co-Founder** of Air Dive, a Bangalore tech agency helping MSMEs and startups modernize their infrastructure. My co-founders and I met while coordinating a college tech fest and turned that into a formally incorporated company, where I own DevOps and infrastructure end-to-end.
+I'm a **DevOps Engineer** who builds scalable, secure, automated cloud systems — and the **Co-Founder** of Air Dive, a Shivpuri tech agency helping MSMEs and startups modernize their infrastructure. My co-founders and I met while coordinating a college tech fest and turned that into a formally incorporated company, where I own DevOps and infrastructure end-to-end.
 
 - ⚙️ Work across **AWS, Docker, Kubernetes, Terraform, GitHub Actions, and DevSecOps tooling** to improve delivery speed, reliability, and security posture across the full software lifecycle
 - 📉 Reduced deployment time by **30%** through CI/CD pipeline automation
