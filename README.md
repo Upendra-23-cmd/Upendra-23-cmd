@@ -144,7 +144,7 @@ I'm a **DevOps Engineer** who builds scalable, secure, automated cloud systems �
 
 ## 💼 Experience
 
-### Co-Founder & DevOps Engineer · Air Dive
+###  DevOps Engineer · Air Dive
 `Present`  Bangalore, India
 
 - Co-founded and helped formally incorporate Air Dive as a private limited company; own DevOps and infrastructure end-to-end
